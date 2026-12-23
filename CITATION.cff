@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "引用本專案時，請使用下列資料，並寫明版本日期。"
+title: "AI 代理交易的私法問題：八篇研究草案與 23 個研究題目"
+type: dataset
+authors:
+  - name: "[[AUTHOR]]"
+version: "2026-12-23"
+license: CC-BY-4.0
+repository-code: "https://github.com/[[REPO]]"
+abstract: "臺灣民法下，AI 代理替人做交易的私法問題。研究草案，由 AI 代理起草，沒有律師審閱，未投稿、未刊登。場景虛構，不是法律意見。授權以有著作權的部分為限。"
+keywords:
+  - "AI 代理"
+  - "民法"
+  - "契約"
+  - "臺灣"
