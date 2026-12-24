@@ -2,7 +2,7 @@
  "meta": {
   "title": "值得研究的法律問題：AI 代理與工程風險",
   "version": "v0.7.3",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "notice": [
    "律師、法官、學者、政府四種角度，是由 AI 分別扮演這些角色寫成，不是任何真實律師、法官、學者或機關的意見；歷程裡的出題與討論也都是 AI 模擬，沒有真人與會。",
    "「相反見解」是研究過程中擬出的反方說法，不是學說或法院見解。",
@@ -21,7 +21,8 @@
    "既有研究主線": "持續研究中的主題。"
   },
   "status_note_rule": "條文核過，不等於這一題有了答案。",
-  "license": null
+  "license": "CC BY 4.0",
+  "license_note": "研究題目的資料，在有著作權的範圍內，採創用 CC 姓名標示 4.0（CC BY 4.0）。引自他人的文字、法條和法院裁判不在授權內。"
  },
  "topics": [
   {
@@ -67,11 +68,15 @@
    "papers": [
     {
      "no": 3,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理締結之契約變更與消滅",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p3.md"
     },
     {
      "no": 2,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理締約之成立與履行",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p2.md"
     }
    ],
    "related": [
@@ -169,7 +174,9 @@
    "papers": [
     {
      "no": 2,
-     "extent": "只順帶提到"
+     "extent": "只順帶提到",
+     "title": "AI 代理締約之成立與履行",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p2.md"
     }
    ],
    "related": [],
@@ -218,7 +225,9 @@
    "papers": [
     {
      "no": 1,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理表示之歸屬、錯誤與到達：以民法總則為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p1.md"
     }
    ],
    "related": [],
@@ -274,11 +283,15 @@
    "papers": [
     {
      "no": 1,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理表示之歸屬、錯誤與到達：以民法總則為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p1.md"
     },
     {
      "no": 5,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理購置之授權範圍與契約效力：以比價、下單、付款與受領之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p5.md"
     }
    ],
    "related": [
@@ -303,7 +316,7 @@
    "why_it_matters": "雙方各說「可以」，若指的不是同一版條件，就可能沒有合致（雙方意思對上、達成一致）。",
    "limits": "若雙方事前約定某種自動回覆即表示承諾某一特定版本，而且雙方指的是同一版，這個判斷就翻轉。",
    "current_law": "民法第153條：「當事人互相表示意思一致者，無論其為明示或默示，契約即為成立。當事人對於必要之點，意思一致，而對於非必要之點，未經表示意思者，推定其契約為成立，關於該非必要之點，當事人意思不一致時，法院應依其事件之性質定之。」\n民法第88條：「意思表示之內容有錯誤，或表意人若知其事情即不為意思表示者，表意人得將其意思表示撤銷之。但以其錯誤或不知事情，非由表意人自己之過失者為限。」（其餘略）\n民法第89條：「意思表示，因傳達人或傳達機關傳達不實者，得比照前條之規定撤銷之。」\n民法第90條：「前二條之撤銷權，自意思表示後，經過一年而消滅。」",
-   "current_state": "研究草案認為，機器回的收件回條只說明訊息進了對方系統，不等於同意，也不證明內容一致；雙方畫面各顯示已同意，也不足以證明就同一內容合致。",
+   "current_state": "研究草案認為，機器回的收件回條至多證明它所記的那次收件，有沒有進到對方指定的入口要另外證明；回條不等於同意，也不證明內容一致；雙方畫面各顯示已同意，也不足以證明就同一內容合致。",
    "case": "虛構場景：兩家公司的 AI 各自回覆「可以」，卻沒有確認指的是同一版條件。",
    "perspectives": {
     "lawyer": "對方只用代轉文字和技術回執主張雙方已確認時，可以要求證明原發言者的表示、確認版本與代轉權限，沒有這些紀錄就抗辯未證明合致。",
@@ -335,11 +348,15 @@
    "papers": [
     {
      "no": 6,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理電子締約之成立時點：以入口進入、已讀、回執與承諾到達之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p6.md"
     },
     {
      "no": 2,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理締約之成立與履行",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p2.md"
     }
    ],
    "related": [
@@ -351,10 +368,11 @@
    "history": [
     "第二輪 AI 模擬出題（2026-12-22）：律師、法官、學者角度提出或補充。",
     "第三輪 AI 模擬出題（2026-12-22）：其他題目的討論補充到這一題。",
-    "2026-12-23：逐題對照八篇論文，更新為 v0.7.3。"
+    "2026-12-23：逐題對照八篇論文，更新為 v0.7.3。",
+    "2026-12-24：照公開的論文更正：收件回條至多證明它所記的那次收件。"
    ],
    "version": "v0.7.3",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   {
    "id": "B1",
@@ -395,7 +413,9 @@
    "papers": [
     {
      "no": 5,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理購置之授權範圍與契約效力：以比價、下單、付款與受領之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p5.md"
     }
    ],
    "related": [
@@ -451,7 +471,9 @@
    "papers": [
     {
      "no": 8,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 問答介面下之流式定型化契約：定型化性質、個別磋商與版本確認之界線",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p8.md"
     }
    ],
    "related": [
@@ -503,11 +525,15 @@
    "papers": [
     {
      "no": 7,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理大量對外交易之危險活動責任：以民法第 191 條之 3 為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p7.md"
     },
     {
      "no": 4,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理服務契約之定性與責任分界",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p4.md"
     }
    ],
    "related": [
@@ -565,11 +591,15 @@
    "papers": [
     {
      "no": 2,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理締約之成立與履行",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p2.md"
     },
     {
      "no": 6,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理電子締約之成立時點：以入口進入、已讀、回執與承諾到達之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p6.md"
     }
    ],
    "related": [
@@ -632,11 +662,15 @@
    "papers": [
     {
      "no": 4,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理服務契約之定性與責任分界",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p4.md"
     },
     {
      "no": 1,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理表示之歸屬、錯誤與到達：以民法總則為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p1.md"
     }
    ],
    "related": [
@@ -697,7 +731,9 @@
    "papers": [
     {
      "no": 3,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理締結之契約變更與消滅",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p3.md"
     }
    ],
    "related": [
@@ -755,11 +791,15 @@
    "papers": [
     {
      "no": 3,
-     "extent": "只寫到一部分"
+     "extent": "只寫到一部分",
+     "title": "AI 代理締結之契約變更與消滅",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p3.md"
     },
     {
      "no": 5,
-     "extent": "只寫到一部分"
+     "extent": "只寫到一部分",
+     "title": "AI 代理購置之授權範圍與契約效力：以比價、下單、付款與受領之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p5.md"
     }
    ],
    "related": [],
@@ -810,11 +850,15 @@
    "papers": [
     {
      "no": 6,
-     "extent": "只順帶提到"
+     "extent": "只順帶提到",
+     "title": "AI 代理電子締約之成立時點：以入口進入、已讀、回執與承諾到達之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p6.md"
     },
     {
      "no": 3,
-     "extent": "只順帶提到"
+     "extent": "只順帶提到",
+     "title": "AI 代理締結之契約變更與消滅",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p3.md"
     }
    ],
    "related": [
@@ -875,11 +919,15 @@
    "papers": [
     {
      "no": 6,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理電子締約之成立時點：以入口進入、已讀、回執與承諾到達之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p6.md"
     },
     {
      "no": 2,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理締約之成立與履行",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p2.md"
     }
    ],
    "related": [
@@ -1040,11 +1088,15 @@
    "papers": [
     {
      "no": 6,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理電子締約之成立時點：以入口進入、已讀、回執與承諾到達之分離為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p6.md"
     },
     {
      "no": 1,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理表示之歸屬、錯誤與到達：以民法總則為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p1.md"
     }
    ],
    "related": [
@@ -1103,7 +1155,9 @@
    "papers": [
     {
      "no": 3,
-     "extent": "只順帶提到"
+     "extent": "只順帶提到",
+     "title": "AI 代理締結之契約變更與消滅",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p3.md"
     }
    ],
    "related": [
@@ -1161,11 +1215,15 @@
    "papers": [
     {
      "no": 4,
-     "extent": "只寫到一部分"
+     "extent": "只寫到一部分",
+     "title": "AI 代理服務契約之定性與責任分界",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p4.md"
     },
     {
      "no": 7,
-     "extent": "只寫到一部分"
+     "extent": "只寫到一部分",
+     "title": "AI 代理大量對外交易之危險活動責任：以民法第 191 條之 3 為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p7.md"
     }
    ],
    "related": [
@@ -1269,11 +1327,15 @@
    "papers": [
     {
      "no": 7,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理大量對外交易之危險活動責任：以民法第 191 條之 3 為中心",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p7.md"
     },
     {
      "no": 4,
-     "extent": "有討論"
+     "extent": "有討論",
+     "title": "AI 代理服務契約之定性與責任分界",
+     "url": "https://github.com/securatw/ai-agent-private-law-tw/blob/main/papers/p4.md"
     }
    ],
    "related": [
