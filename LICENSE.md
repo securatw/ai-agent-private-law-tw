@@ -2,7 +2,7 @@
 
 這一頁是白話摘要。正式條款在 [LICENSE](LICENSE) 檔，兩邊有出入時以正式條款為準。
 
-八篇論文、研究題目的資料和自律規範草案，在有著作權的範圍內，採創用 CC 姓名標示 4.0 國際授權（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
+九篇論文、研究題目的資料和自律規範草案，在有著作權的範圍內，採創用 CC 姓名標示 4.0 國際授權（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）。
 
 ## 你可以做什麼
 
