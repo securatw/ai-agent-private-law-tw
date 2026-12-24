@@ -1,10 +1,14 @@
-# AI 代理交易的私法問題：八篇研究草案與 23 個研究題目
+# AI 代理交易的私法問題：八篇動態論文與 23 個研究題目
 
-AI 代理是能替人下單、回覆、談條件的 AI 程式。它做的交易在臺灣民法上怎麼算？這裡放了八篇論文和 23 個還沒有定論的題目，歡迎拿去讀、改、接著研究。
+AI 代理是能替人下單、回覆、談條件的 AI 程式。它做的交易在臺灣民法上怎麼算？這裡放了八篇論文和 23 個還沒有定論的題目，想幫大家釐清：現階段讓 AI 替自己做事，可以怎麼保護自己。
+
+這八篇是動態論文，寫的是階段性建議。法規變了、實作的經驗多了，或有人指出哪裡不對，內容就跟著更正，每一版都標日期。這是照現在的情況寫的，以後還會再改，歡迎大家一起集思廣益。
+
+我們也希望這些內容能供 AI 代理產業訂自律規範時參考。目前沒有提交給任何公會或主管機關。
 
 > 目前狀態
 >
-> - 八篇都是研究草案，版本日期 2026-12-23。沒有投稿，也沒有刊登在任何期刊。
+> - 八篇都是研究草案，會持續更正，這一版的日期是 2026-12-24。沒有投稿，也沒有刊登在任何期刊。
 > - 沒有律師或其他人類專家審閱過。
 > - 文字由 AI 代理依發起人指示起草。法條比對過全國法規資料庫，從不同立場讀稿的讀者也是 AI。
 > - 本研究由省心科技股份有限公司提供。該公司開發 AI 代理交易的系統，對這個主題有利害關係；公開版不寫自家系統的細節，也不拿它當證據。
@@ -35,7 +39,7 @@ AI 代理是能替人下單、回覆、談條件的 AI 程式。它做的交易�
 
 每一題的全文在 [discussions/](discussions) 資料夾，一題一個檔案，用小寫題號命名，例如 [s1.md](discussions/s1.md)。每一題寫明要找什麼、要交回什麼，並附虛構場景、一個可能是錯的猜想，以及還要查證的事項。多數題目另附現行法條文和 AI 擬的相反見解，有些還沒有。
 
-一個題目對應一則 issue（GitHub 上的討論串），題號和[網站研究頁]([[SITE_URL]])相同。想做哪一題，就在那一則留言說你要接。同一題可以好幾個人接，接題沒有約定任何報酬。
+一個題目對應一則 [issue](https://github.com/securatw/ai-agent-private-law-tw/issues)（GitHub 上的討論串），題號和[網站研究頁](https://securatw.com/conjectures/)相同。想做哪一題，就在那一則留言說你要接。同一題可以好幾個人接，接題沒有約定任何報酬。
 
 ## 怎麼引用
 
@@ -43,11 +47,11 @@ AI 代理是能替人下單、回覆、談條件的 AI 程式。它做的交易�
 
 整套：
 
-> [[AUTHOR]]，《AI 代理交易的私法問題：八篇研究草案與 23 個研究題目》，2026-12-23 版，https://github.com/[[REPO]] 。
+> 陳柏諭（省心科技股份有限公司），《AI 代理交易的私法問題：八篇動態論文與 23 個研究題目》，2026-12-24 版，https://github.com/securatw/ai-agent-private-law-tw 。
 
 單篇：
 
-> [[AUTHOR]]，〈AI 代理締約之成立與履行〉（研究草案，2026-12-23 版），https://github.com/[[REPO]] ，papers/p2.md。
+> 陳柏諭（省心科技股份有限公司），〈AI 代理締約之成立與履行〉（動態論文，研究草案，2026-12-24 版），https://github.com/securatw/ai-agent-private-law-tw ，papers/p2.md。
 
 ## 怎麼提修改
 
@@ -59,8 +63,8 @@ AI 代理是能替人下單、回覆、談條件的 AI 程式。它做的交易�
 
 聯絡：hello@securatw.com
 
-開放日期：[[OPEN_DATE]]
+開放日期：2026-12-24
 
 ## In English
 
-This repository holds eight research drafts and 23 research topics, written in Traditional Chinese. They ask private-law questions about AI agents that make transactions under the Civil Code of Taiwan. AI agents drafted the texts under the direction of the initiator (version 2026-12-23). No lawyer or other human expert has reviewed them. They have not been submitted to or published in any journal. The provider, 省心科技股份有限公司, develops systems for such transactions, so it has an interest in the subject. Nothing here is legal advice. To the extent copyright exists, the papers and topic data are licensed under CC BY 4.0. To cite: [[AUTHOR]], "AI 代理交易的私法問題：八篇研究草案與 23 個研究題目", version 2026-12-23, https://github.com/[[REPO]].
+This repository holds eight living papers and 23 research topics, written in Traditional Chinese. They ask private-law questions about AI agents that make transactions under the Civil Code of Taiwan. The aim is to help people see how they can protect themselves when they let AI act for them today. The papers are research drafts. Their suggestions are provisional, and we correct them as the law, practice and comments change. We hope that the industry can use them as a reference when it writes rules for self-regulation. They have not been submitted to any industry association or authority. AI agents drafted the texts under the direction of the initiator (version 2026-12-24). No lawyer or other human expert has reviewed them. They have not been submitted to or published in any journal. The provider, 省心科技股份有限公司, develops systems for such transactions, so it has an interest in the subject. Nothing here is legal advice. To the extent copyright exists, the papers and topic data are licensed under CC BY 4.0. To cite: 陳柏諭（省心科技股份有限公司）, "AI 代理交易的私法問題：八篇動態論文與 23 個研究題目", version 2026-12-24, https://github.com/securatw/ai-agent-private-law-tw.

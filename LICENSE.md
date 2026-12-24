@@ -10,7 +10,7 @@
 
 ## 條件：標示來源
 
-- 寫出作者 [[AUTHOR]]，附上本專案連結 https://github.com/[[REPO]] 。
+- 寫出作者 陳柏諭（省心科技股份有限公司），附上本專案連結 https://github.com/securatw/ai-agent-private-law-tw 。
 - 註明採 CC BY 4.0，附上授權條款連結。
 - 保留原檔裡的著作權、授權與不擔保聲明。
 - 改過內容就註明你改過，並保留先前的修改標示。
